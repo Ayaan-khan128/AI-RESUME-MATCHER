@@ -1,0 +1,503 @@
+.page-container {
+  background: linear-gradient(135deg, lab(19.44% 8.37 -32.63 / 0.077), hsla(154, 64%, 43%, 0.493));
+  background: linear-gradient(135deg, hwb(202 6% 42% / 0.675), #160d3d83);
+  text-align: center;
+  
+  padding: 40px 20px;
+  min-height: 100vh;
+  
+  
+}
+.page-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #214141, #324e5c, #2d5454);
+  color: #d4d44b;
+}
+.page-container {
+  background: radial-gradient(circle at top, #32456c, #2b1c1c);
+}
+.home-title {
+  color: #ffffff;
+}
+.home-subtitle {
+  color: #cbd5f5;
+}
+.home-subtitle {
+  color: #cbd5f5;
+}
+.btn.primary {
+  background-color: #3b82f6;
+}
+
+.btn.secondary {
+  background-color: #22c55e;
+}
+
+.btn.explore {
+  background-color: #f97316;
+}
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+}
+.sample-result {
+  background: #16a34a;
+  color: white;
+  border-radius: 12px;
+  padding: 15px;
+}
+h1{
+  font-family:'Poppins', sans-serif;
+  font-weight:700;
+  font-size:3.2rem;
+  letter-spacing:0.5px;
+}
+
+
+.form-container {
+  background: #ffffff2d;
+  border: 1px solid #dddddd69;
+  border-radius: 10px;
+  width: 50%;
+  max-width:600px;
+  margin: 20px auto;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #091d32;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #e2deddf7;
+  border-radius: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  
+  background: #020c16;
+  border: none;
+  color: hsla(169, 50%, 57%, 0.984);
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.result-box {
+  margin-top: 20px;
+  text-align: left;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #cccccc70;
+  padding: 8px;
+}
+
+th {
+  background-color: #f1f1f163;
+}
+
+.btn {
+  padding: 10px 40px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn.primary {
+  background: #007bff;
+  color: rgba(255, 255, 255, 0.974);
+}
+
+.btn.secondary {
+  background: #28a745;
+  color: rgba(255, 255, 255, 0.96);
+}
+
+.button-group {
+  margin-top: 20px;
+  display:flex;
+  gap:20px;
+  justify-content:center;
+}
+.progress-bar-container {
+  width: 100%;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  transition: width 0.5s ease-in-out;
+}
+match-container{
+  max-width:1400px;
+  width:100%;
+}
+.top-match {
+  background-color: #d4edda; /* light green */
+  font-weight: bold;
+}
+.badge {
+  background: green;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 5px;
+  margin-left: 10px;
+  font-size: 12px;
+}
+.full-results {
+  width: 100%;
+  padding: 20px 50px;
+  text-align: left;
+}
+
+.full-results table {
+  width: 100%;
+}
+.home-title {
+  margin-top:5px;
+  text-align:center;
+  font-size: 4rem;
+  font-weight: 700;
+  
+}
+
+.home-subtitle {
+  font-size: 1.5rem;
+  max-width: 700px;
+  margin:15px auto;
+  line-height:1.6;
+  
+
+  
+}
+.page-container {
+  padding-top: 10px;   /* pushes content down nicely */
+}
+
+.explore-btn-container {
+  margin-top: 90px;
+  display: flex;
+  justify-content: center;
+}
+.btn.explore {
+  background: #ff7a00;
+  color: white;
+  padding: 10px 45px;
+  border-radius: 6px;
+  font-weight: bold;
+  display:inline-block;
+}
+
+.btn.explore:hover {
+  background: #e66a00;
+}
+.job-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.job-card {
+  background: rgba(255, 255, 255, 0.584);
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.job-card h3 {
+  margin-bottom: 10px;
+}
+
+.job-card button {
+  margin-top: 10px;
+}
+.job-card:hover {
+  transform: translateY(-5px);
+  transition: 0.2s;
+}
+/* Title */
+.jobs-title {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Grid */
+.job-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card */
+.job-card {
+  backdrop-filter: blur(10px);
+  background: rgba(33, 87, 86, 0.6);
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Hover effect */
+.job-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Icon */
+.job-icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* Skills badges */
+.skills-container {
+  margin: 10px 0;
+}
+
+.skill-badge {
+  display: inline-block;
+  background: #007bff;
+  color: white;
+  padding: 5px 10px;
+  margin: 4px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+/* Button */
+.job-card button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.job-card button:hover {
+  background: linear-gradient(45deg, #0056b3, #0096c7);
+}
+/* Dark Mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .job-card {
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+.dark .form-container {
+  background: rgba(255,255,255,0.08);
+}
+.loader {
+  margin: 20px auto;
+  width: 40px;
+  height: 40px;
+  border: 5px solid #ccc;
+  border-top: 5px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.download-btn {
+  margin-left: 0px;
+  
+  padding: 5px 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.missing-badge {
+  background: red;
+  color: white;
+  padding: 3px 6px;
+  margin: 2px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+.button-group {
+  display: flex;
+  gap: 200px;
+  justify-content: center;
+  flex-wrap: wrap;  /* responsive */
+}
+
+.button-group button {
+  padding: 15px 40px;
+  border-radius: 8px;
+}
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 135px;
+  margin-top: 60px;
+}
+
+.card {
+  background: rgba(8, 158, 71, 0.567);
+  padding: 20px;
+  border-radius: 15px;
+  margin-top:0px;
+  width: 200px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.result-card {
+  background: rgba(30, 138, 171, 0.468);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.result-card:hover {
+  transform: translateY(-5px);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.score {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #120879bd;
+}
+
+/* Progress bar */
+.progress-bar {
+  height: 8px;
+  background: #eee;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 10px;
+}
+
+/* Tags */
+.tag {
+  display: inline-block;
+  padding: 6px 10px;
+  margin: 5px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.green {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.red {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.download {
+  margin-top: 10px;
+  background: #007cf0;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Best match highlight */
+.top-match {
+  border: 2px solid #00c853;
+}
+/* Background upgrade */
+
+
+/* NEW: Sample result */
+.sample-result {
+  margin-top: 45px;
+  margin-left:5px;
+  margin-right:20px;
+  background: rgb(25, 168, 176);
+  color: black;
+  padding: 15px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.green {
+  color: green;
+  font-weight: bold;
+}
+
+.red {
+  color: red;
+}
